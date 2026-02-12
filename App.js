@@ -12,6 +12,7 @@ import DashboardScreen from './src/screens/DashboardScreen';
 import BookingScreen from './src/screens/BookingScreen';
 import AdminScreen from './src/screens/AdminScreen';
 import GalleryScreen from './src/screens/GalleryScreen';
+import LiveCameraScreen from './src/screens/LiveCameraScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -85,6 +86,7 @@ export default function App() {
                 <Stack.Screen name="Dashboard" component={DashboardScreen} />
                 <Stack.Screen name="Booking" component={BookingScreen} />
                 <Stack.Screen name="Gallery" component={GalleryScreen} />
+                <Stack.Screen name="LiveCamera" component={LiveCameraScreen} />
                 {user.role === 'admin' && (
                   <Stack.Screen name="Admin" component={AdminScreen} />
                 )}
