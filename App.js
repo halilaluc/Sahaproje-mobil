@@ -11,6 +11,7 @@ import AuthScreen from './src/screens/AuthScreen';
 import DashboardScreen from './src/screens/DashboardScreen';
 import BookingScreen from './src/screens/BookingScreen';
 import AdminScreen from './src/screens/AdminScreen';
+import GalleryScreen from './src/screens/GalleryScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -83,6 +84,7 @@ export default function App() {
               <>
                 <Stack.Screen name="Dashboard" component={DashboardScreen} />
                 <Stack.Screen name="Booking" component={BookingScreen} />
+                <Stack.Screen name="Gallery" component={GalleryScreen} />
                 {user.role === 'admin' && (
                   <Stack.Screen name="Admin" component={AdminScreen} />
                 )}
